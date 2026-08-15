@@ -1,0 +1,31 @@
+2026-08-14 11:52:28.408 [info] Extension host with pid 7116 started
+2026-08-14 11:52:28.408 [error] Error: EEXIST: file already exists, open '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock'
+2026-08-14 11:52:28.408 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-08-14 11:52:28.409 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock': The lock does not look stale, elapsed: 853 ms, giving up.
+2026-08-14 11:52:28.424 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2-1/vscode.lock': Lock acquired.
+2026-08-14 11:52:30.961 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-14 11:52:30.963 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-14 11:52:30.963 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python'
+2026-08-14 11:52:30.964 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2026-08-14 11:52:31.965 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-08-14 11:52:32.064 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-08-14 11:52:32.064 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-14 11:52:32.305 [info] Eager extensions activated
+2026-08-14 11:52:32.305 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:32.306 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:32.307 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-08-14 11:52:32.307 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-08-14 11:52:32.308 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:32.308 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:32.309 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:37.827 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 11:52:37.828 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 11:52:37.828 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 11:52:38.740 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 11:52:42.529 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-08-14 11:59:23.795 [error] [ms-python.python] provider FAILED
+2026-08-14 11:59:23.796 [error] Error: AttributeError: 'HoverDisable' object has no attribute 'namespace_'
+    at ae (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2045190)
+    at oe (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2043156)
+    at Immediate.<anonymous> (/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/out/client/extension.js:2:2039455)
+    at processImmediate (node:internal/timers:504:21)

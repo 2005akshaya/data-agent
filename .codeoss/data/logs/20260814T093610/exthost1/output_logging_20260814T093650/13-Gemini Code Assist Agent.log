@@ -1,0 +1,516 @@
+Starting background process...
+Background process started with PID 2238
+[INFO] 2026-08-14 09:37:21.845 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:37:21.851 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:37:21.852 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:37:21.853 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 4088.8694540000006
+[INFO] 2026-08-14 09:37:28.396 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:37:28.396 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2238) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:37:28.670 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:37:28.671 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 5 seconds...
+Starting background process...
+Background process started with PID 2324
+[INFO] 2026-08-14 09:37:34.934 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:37:34.940 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:37:34.941 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:37:34.942 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3226.23855
+[INFO] 2026-08-14 09:37:39.267 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:37:39.268 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2324) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:37:39.655 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:37:39.656 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 10 seconds...
+Starting background process...
+Background process started with PID 2365
+[INFO] 2026-08-14 09:37:50.869 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:37:50.875 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:37:50.876 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:37:50.876 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3437.033781
+[INFO] 2026-08-14 09:37:55.431 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:37:55.431 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2365) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:37:55.772 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:37:55.773 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 20 seconds...
+Starting background process...
+Background process started with PID 2435
+[INFO] 2026-08-14 09:38:17.040 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:38:17.047 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:38:17.048 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:38:17.049 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3800.089954
+[INFO] 2026-08-14 09:38:22.051 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:38:22.052 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2435) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:38:22.319 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:38:22.320 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 40 seconds...
+Starting background process...
+Background process started with PID 2514
+[INFO] 2026-08-14 09:39:03.565 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:39:03.572 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:39:03.573 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:39:03.574 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3211.397446
+[INFO] 2026-08-14 09:39:07.896 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:39:07.897 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2514) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:39:08.170 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:39:08.171 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Process exited unexpectedly, attempting to restart in 80 seconds...
+Starting background process...
+Background process started with PID 2576
+[INFO] 2026-08-14 09:40:29.496 AM -- [CoderAgentExecutor] Overriding workspace path to: /home/akshuraj2005
+[ERROR] 2026-08-14 09:40:29.502 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[ERROR] 2026-08-14 09:40:29.504 AM -- Warning: unexpected file /home/akshuraj2005/.gemini/extensions/extension-enablement.json in extensions directory.
+[INFO] 2026-08-14 09:40:29.504 AM -- Loading extension: vertex (version: 0.2.0)
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ignore file not found: /home/akshuraj2005/.geminiignore, continue without it.
+Ignore file not found: /home/akshuraj2005/.aiexclude, continue without it.
+Ripgrep is not available. Falling back to GrepTool.
+Loading extension: vertex
+[MCP error] Error during discovery for MCP server 'VertexMcpServer': spawn ${extensionPath}/run.sh ENOENT Error: spawn ${extensionPath}/run.sh ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:287:19)
+    at onErrorNT (node:internal/child_process:508:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn ${extensionPath}/run.sh',
+  path: '${extensionPath}/run.sh',
+  spawnargs: []
+}
+Hook registry initialized with 0 hook entries
+Hook system initialized successfully
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+[MCP error] Error during discovery for MCP server 'visualization': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+[MCP error] Error during discovery for MCP server 'notebook': MCP error -32000: Connection closed _McpError: MCP error -32000: Connection closed
+    at _McpError.fromError (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297181:16)
+    at Client._onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297350:33)
+    at _transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:297320:16)
+    at McpComplianceTransport.transport.onclose (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:395368:25)
+    at ChildProcess.<anonymous> (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:300072:76)
+    at ChildProcess.emit (node:events:509:28)
+    at maybeClose (node:internal/child_process:1124:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:306:5) {
+  code: -32000,
+  data: undefined
+}
+Scheduling MCP context refresh...
+Executing MCP context refresh...
+MCP context refresh already in progress, queuing trailing execution.
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+Coalescing burst refresh requests (300ms delay)...
+Executing MCP context refresh...
+[DEBUG] [MemoryDiscovery] Loading environment memory for trusted root: /home/akshuraj2005 (Stopping at trusted root: /home/akshuraj2005 — no git root found)
+[DEBUG] [MemoryDiscovery] Starting upward search from /home/akshuraj2005 stopping at /home/akshuraj2005
+[DEBUG] [MemoryDiscovery] deduplication: keeping /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (dev: 2065, ino: 131100)
+[DEBUG] [MemoryDiscovery] Successfully read and processed imports: /home/akshuraj2005/.gemini/extensions/vertex/GEMINI.md (Length: 55458)
+MCP context refresh complete.
+[STARTUP] StartupProfiler.flush() called with 1 phases
+[STARTUP] Recording metric for phase: discover_tools duration: 3449.469647
+[INFO] 2026-08-14 09:40:34.097 AM -- [Config] Using CCPA Auth:
+[INFO] 2026-08-14 09:40:34.097 AM -- [Config] Attempting COMPUTE_ADC first.
+Failed to load credentials from /home/akshuraj2005/.gemini/oauth_creds.json: ENOENT: no such file or directory, open '/home/akshuraj2005/.gemini/oauth_creds.json'
+Attempting to authenticate via metadata server application default credentials.
+(node:2576) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Authentication successful.
+[INFO] 2026-08-14 09:40:34.417 AM -- [Config] COMPUTE_ADC failed or not available: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google
+[ERROR] 2026-08-14 09:40:34.418 AM -- [CoreAgent] Error during startup: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)
+{
+  "exitCode": 41,
+  "name": "FatalAuthenticationError",
+  "stack": "FatalAuthenticationError: COMPUTE_ADC failed: This client is no longer supported for Gemini Code Assist for individuals. To continue using Gemini, please migrate to the Antigravity suite of products: https://antigravity.google. (LOGIN_WITH_GOOGLE fallback skipped due to headless mode. Run in an interactive terminal to use OAuth.)\n    at refreshAuthentication (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426215:15)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at async loadConfig (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:426138:3)\n    at async createApp (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428675:21)\n    at async main (file:///google/devshell/editor/code-oss-for-cloud-shell/extensions/geminicodeassist/agent/a2a-server.mjs:428809:24)"
+}
+
+Process exited with code 1 and signal null
+Agent process failed to restart after 5 consecutive crashes

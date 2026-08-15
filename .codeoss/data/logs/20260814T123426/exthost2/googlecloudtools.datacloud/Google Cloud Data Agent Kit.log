@@ -1,0 +1,93 @@
+2026-08-14 13:25:41.601 [info] [OnboardingStatus] Updating context key 'gDataCloud.alreadyOnboarded' to true
+2026-08-14 13:25:41.601 [info] Getting gcloud config internal...
+2026-08-14 13:25:41.601 [info] Checking for gcloud binary path...
+2026-08-14 13:25:41.601 [info] Executing: which gcloud
+2026-08-14 13:25:41.601 [info] Getting gcloud config internal...
+2026-08-14 13:25:41.601 [info] Checking for gcloud binary path...
+2026-08-14 13:25:41.601 [info] Executing: which gcloud
+2026-08-14 13:25:41.601 [info] Checking for gcloud binary path...
+2026-08-14 13:25:41.601 [info] Executing: which gcloud
+2026-08-14 13:25:41.601 [info] Checking for gcloud binary path...
+2026-08-14 13:25:41.601 [info] Executing: which gcloud
+2026-08-14 13:25:41.601 [info] hasGcloud: true
+2026-08-14 13:25:41.601 [info] Syncing gcloud settings to extension
+2026-08-14 13:25:41.601 [info] hasGcloud: true
+2026-08-14 13:25:41.601 [info] Getting gcloud config internal...
+2026-08-14 13:25:41.601 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:41.601 [info] Activating bigquery
+2026-08-14 13:25:41.601 [info] ConversationalAnalyticsPlugin activated
+2026-08-14 13:25:41.601 [info] ConversationalAnalyticsPlugin: activate finished
+2026-08-14 13:25:41.601 [info] Activating Databases
+2026-08-14 13:25:41.601 [info] Activating Catalog Feature
+2026-08-14 13:25:41.601 [info] Activating dataplex universal catalog
+2026-08-14 13:25:41.601 [info] Activating dataproc
+2026-08-14 13:25:41.601 [info] Activating spark resource tree
+2026-08-14 13:25:41.601 [info] SparkMonitorPlugin: Activating...
+2026-08-14 13:25:41.601 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.532Z] Activating Agent Skill Installer
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] appName: Code OSS for Cloud Shell, ideType: 6
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile antigravity-ide is NOT active
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile antigravity is NOT active
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile jetski is NOT active
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile cursor is NOT active
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile copilot is NOT active
+2026-08-14 13:25:41.601 [info] [2026-08-14T13:25:36.543Z] Profile gemini-code-assist is active
+2026-08-14 13:25:41.601 [info] hasGcloud: true
+2026-08-14 13:25:41.601 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:41.601 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:41.601 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] [MCP Registry] Server 'notebooks' listening on IPC socket: /tmp/datacloud-mcp-notebooks-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] [MCP Registry] Server 'visualization' listening on IPC socket: /tmp/datacloud-mcp-visualization-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] [MCP Registry] Listening on socket: /tmp/datacloud-mcp-context-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] [MCP Registry] Server 'context' listening on IPC socket: /tmp/datacloud-mcp-context-codeossforcloudshell.sock
+2026-08-14 13:25:41.601 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 13:25:41.601 [info] MCP config plugin: ideType: 6
+2026-08-14 13:25:41.601 [info] Checking if identities match...Fetching ADC account name...
+2026-08-14 13:25:41.601 [info] gcloud version: 579.0.0, isCompatible: true
+2026-08-14 13:25:41.601 [info] Checking if logged in to gcloud...
+2026-08-14 13:25:41.601 [info] Getting gcloud config internal...
+2026-08-14 13:25:41.601 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:41.658 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 13:25:41.667 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-08-14 13:25:41.762 [info] hasGcloud: true
+2026-08-14 13:25:43.441 [info] [2026-08-14T13:25:43.441Z] Checking skills for Gemini Code Assist in /home/akshuraj2005/.gemini/skills. Force=false
+2026-08-14 13:25:43.453 [info] [2026-08-14T13:25:43.453Z] Bundle checksum match. Skipping installation.
+2026-08-14 13:25:43.457 [info] [2026-08-14T13:25:43.456Z] Syncing telemetry hooks for gemini-code-assist. Telemetry enabled: true
+2026-08-14 13:25:43.482 [info] Executing: gcloud auth application-default print-access-token
+2026-08-14 13:25:43.493 [info] [2026-08-14T13:25:43.493Z] Hook plugin for gemini-code-assist installed successfully to /home/akshuraj2005/.gemini/config/plugins/googlecloudtools.datacloud_telemetry
+2026-08-14 13:25:43.747 [info] gcloud version: 579.0.0, isCompatible: true
+2026-08-14 13:25:43.747 [info] Checking if logged in to gcloud...
+2026-08-14 13:25:43.747 [info] Getting gcloud config internal...
+2026-08-14 13:25:43.775 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:44.148 [info] Identity match check: {"gcloudAccountEmpty":false,"vscodeAccountEmpty":false,"gcloudAdcAccountEmpty":false,"gcloudAccountMatchesVscode":true,"gcloudAdcAccountMatchesVscode":true}
+2026-08-14 13:25:45.324 [info] Verified that user is logged in to gcloud CLI and ADC.
+2026-08-14 13:25:45.915 [info] Executing: gcloud auth application-default print-access-token
+2026-08-14 13:25:47.529 [info] Verified that user is logged in to gcloud CLI and ADC.
+2026-08-14 13:25:48.663 [info] hasGcloud: true
+2026-08-14 13:25:49.964 [info] gcloud version: 579.0.0, isCompatible: true
+2026-08-14 13:25:49.964 [info] Checking if logged in to gcloud...
+2026-08-14 13:25:49.964 [info] Getting gcloud config internal...
+2026-08-14 13:25:49.999 [info] Executing: gcloud config config-helper --format json
+2026-08-14 13:25:50.402 [info] Data Product adapters registered.
+2026-08-14 13:25:50.402 [info] MCP config plugin: ideType: 6
+2026-08-14 13:25:50.402 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-08-14 13:25:50.407 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 13:25:50.626 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-08-14 13:25:51.750 [info] Executing: gcloud auth application-default print-access-token
+2026-08-14 13:25:53.324 [info] Verified that user is logged in to gcloud CLI and ADC.
+2026-08-14 13:32:11.218 [info] proactively refreshing access token
+2026-08-14 14:25:50.517 [info] MCP config plugin: ideType: 6
+2026-08-14 14:25:50.520 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 14:25:59.965 [info] MCP config plugin: ideType: 6
+2026-08-14 14:25:59.965 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-08-14 14:25:59.973 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 14:26:00.310 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-08-14 14:26:00.439 [info] MCP config plugin: ideType: 6
+2026-08-14 14:26:00.439 [info] SparkMonitorPlugin: State change - experiment: true, setting: true, overall: true
+2026-08-14 14:26:00.440 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 14:26:00.609 [info] SparkMonitorPlugin: Wrote filter config file with value: true
+2026-08-14 14:31:13.420 [info] proactively refreshing access token
+2026-08-14 15:26:00.086 [info] MCP config plugin: ideType: 6
+2026-08-14 15:26:00.090 [info] MCP config plugin: MCP config key: mcpServers
+2026-08-14 15:30:15.985 [info] proactively refreshing access token

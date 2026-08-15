@@ -1,0 +1,28 @@
+2026-08-14 12:33:26.750 [info] Extension host with pid 10126 started
+2026-08-14 12:33:26.750 [error] Error: EEXIST: file already exists, open '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock'
+2026-08-14 12:33:26.750 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-08-14 12:33:26.752 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2/vscode.lock': The lock does not look stale, elapsed: 529 ms, giving up.
+2026-08-14 12:33:26.752 [error] Error: EEXIST: file already exists, open '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2-1/vscode.lock'
+2026-08-14 12:33:26.753 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2-1/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-08-14 12:33:26.755 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2-1/vscode.lock': The lock does not look stale, elapsed: 641 ms, giving up.
+2026-08-14 12:33:26.778 [info] Lock '/home/akshuraj2005/.codeoss/data/User/workspaceStorage/78db48f2-2/vscode.lock': Lock acquired.
+2026-08-14 12:33:29.803 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-08-14 12:33:29.805 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-08-14 12:33:29.805 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python'
+2026-08-14 12:33:29.806 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2026-08-14 12:33:30.571 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-08-14 12:33:31.082 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-08-14 12:33:31.273 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-08-14 12:33:31.273 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-08-14 12:33:34.152 [info] Eager extensions activated
+2026-08-14 12:33:34.154 [info] ExtensionService#_doActivateExtension EditorConfig.EditorConfig, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 12:33:34.155 [info] ExtensionService#_doActivateExtension google.cloud-shell, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 12:33:34.155 [info] ExtensionService#_doActivateExtension google.geminicodeassist, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-08-14 12:33:34.156 [info] ExtensionService#_doActivateExtension googlecloudtools.datacloud, startup: false, activationEvent: 'onStartupFinished', root cause: googlecloudtools.cloudcode
+2026-08-14 12:33:34.156 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 12:33:34.157 [info] ExtensionService#_doActivateExtension google.gemini-cli-vscode-ide-companion, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 12:33:34.157 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-08-14 12:33:37.380 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 12:33:37.381 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 12:33:37.381 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-08-14 12:33:40.193 [info] ExtensionService#_doActivateExtension googlecloudtools.cloudcode, startup: false, activationEvent: 'onStartupFinished'
